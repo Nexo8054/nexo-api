@@ -10,7 +10,7 @@ export default async function handler(req, res) {
 
   try {
     const response = await fetch(
-      `https://bronx-web-api.onrender.com/api/key-bronx/aadhar?key=all-demo-free&num=${encodeURIComponent(num)}`
+      `https://num-to-info.asurpapa.workers.dev/api?key=Demo&number=${encodeURIComponent(num)}`
     );
 
     if (!response.ok) {
