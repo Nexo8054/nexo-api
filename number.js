@@ -10,7 +10,7 @@ export default async function handler(req, res) {
 
   try {
     const response = await fetch(
-      `https://num-to-info.asurpapa.workers.dev/api?key=Demo&number=${encodeURIComponent(num)}`
+      `https://num-to-info.asurpapa.workers.dev/api?key=Demo&number={encodeURIComponent(num)}`
     );
 
     if (!response.ok) {
